@@ -9,3 +9,4 @@ wheels/
 # Virtual environments
 .venv
 .env
+agents/meu_agente2/.adk/session.db
